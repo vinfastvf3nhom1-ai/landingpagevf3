@@ -63,11 +63,11 @@ flowchart TD
 
 ## Cấu hình Netlify và trang cảm ơn
 
-1. Tạo Netlify site từ repository; `netlify.toml` đặt sẵn lệnh build, thư mục publish, thư mục Function và fallback cho URL của React Router.
-2. Trong biến môi trường Netlify, đặt `MAIL_HOST`, `MAIL_PORT`, `MAIL_USER`, `MAIL_PASS`, `MAIL_TO` và `MAIL_FROM_NAME` để Function dùng khi gửi thư. Không lưu các giá trị này trong repository.
-3. Gắn subdomain trang cảm ơn vào cùng Netlify site dưới **Domain management**. Netlify cấp hướng dẫn DNS cho domain đó.
-4. Đặt `VITE_THANK_YOU_URL=https://<subdomain-cam-on>/` trong biến **Build** của Netlify rồi deploy lại. Sau khi form được gửi thành công, khách sẽ được chuyển tới subdomain với loại yêu cầu trong query string.
-5. Đặt các biến `VITE_*` ở scope Build và các biến `MAIL_*` ở scope Functions. Netlify không tự đọc `.env` khi build trên cloud; nhập biến trong Dashboard.
+1. Tạo hai Netlify site từ cùng repository: một site landing page và một site cảm ơn. Mỗi site có hostname mặc định riêng dạng `<site-name>.netlify.app`.
+2. `netlify.toml` đặt sẵn lệnh build, thư mục publish, thư mục Function và fallback cho URL của React Router.
+3. Đặt `VITE_THANK_YOU_URL=https://<site-cam-on>.netlify.app/` ở biến **Build** của cả hai site rồi deploy lại. Site cảm ơn nhận loại yêu cầu qua query string và hiện trang cảm ơn tại `/`.
+4. Ở site landing page, đặt `MAIL_HOST`, `MAIL_PORT`, `MAIL_USER`, `MAIL_PASS`, `MAIL_TO` và `MAIL_FROM_NAME` để Function gửi thư. Chỉ nhập các giá trị này trong phần môi trường phía server, không lưu trong repository.
+5. Netlify không tự đọc `.env` khi build trên cloud. Nhập `VITE_*` ở scope Build và `MAIL_*` ở scope Functions trong Dashboard.
 
-Hiện chưa điền URL thật vì cần domain/subdomain của dự án. Khi `VITE_THANK_YOU_URL` chưa cấu hình, form dùng route dự phòng `/cam-on` trên cùng domain.
+Hostname Netlify cụ thể được chọn khi tạo site. Khi chưa đặt `VITE_THANK_YOU_URL`, form dùng route dự phòng `/cam-on` trên cùng hostname. Nếu sau này có domain riêng, có thể gắn thêm hostname tùy chỉnh trong phần quản lý domain của Netlify.
 

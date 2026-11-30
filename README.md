@@ -25,4 +25,4 @@ For Gmail, turn on 2-Step Verification and create an App Password from your Goog
 
 See [docs/landing-page-structure.md](docs/landing-page-structure.md) for the landing page type, content flow from top to bottom, section roles, and SEO checklist.
 
-For a dedicated thank-you subdomain, set the build variable `VITE_THANK_YOU_URL` to its HTTPS root URL and attach that hostname to the same Netlify site. Until that is configured, successful forms use `/cam-on` on the current hostname.
+For a thank-you page on a separate Netlify subdomain, deploy this project to two Netlify sites and set `VITE_THANK_YOU_URL` to the thank-you site's HTTPS root URL in the build environment of both sites. Until that is configured, successful forms use `/cam-on` on the current hostname.
