@@ -1,0 +1,194 @@
+[
+    {
+        "name":  "Trạm sạc VinFast Vincom Mega Mall Times City",
+        "address":  "458 Minh Khai, Hai Bà Trưng, Hà Nội",
+        "city":  "Hà Nội",
+        "type":  "super",
+        "power":  "Siêu nhanh 250kW",
+        "query":  "Trạm sạc VinFast Vincom Mega Mall Times City, Hà Nội"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Mega Mall Royal City",
+        "address":  "72A Nguyễn Trãi, Thanh Xuân, Hà Nội",
+        "city":  "Hà Nội",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Vincom Mega Mall Royal City, Hà Nội"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vinhomes Ocean Park",
+        "address":  "Đa Tốn, Gia Lâm, Hà Nội",
+        "city":  "Hà Nội",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vinhomes Ocean Park, Hà Nội"
+    },
+    {
+        "name":  "Trạm sạc VinFast Landmark 81 - Vinhomes Central Park",
+        "address":  "720A Điện Biên Phủ, Bình Thạnh, TP. Hồ Chí Minh",
+        "city":  "TP. Hồ Chí Minh",
+        "type":  "super",
+        "power":  "Siêu nhanh 250kW",
+        "query":  "Trạm sạc VinFast Landmark 81, TP. Hồ Chí Minh"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Mega Mall Thảo Điền",
+        "address":  "161 Võ Nguyên Giáp, TP. Thủ Đức, TP. Hồ Chí Minh",
+        "city":  "TP. Hồ Chí Minh",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vincom Mega Mall Thảo Điền, TP. Hồ Chí Minh"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vinhomes Grand Park",
+        "address":  "Nguyễn Xiển, Long Thạnh Mỹ, TP. Hồ Chí Minh",
+        "city":  "TP. Hồ Chí Minh",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Vinhomes Grand Park, TP. Hồ Chí Minh"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Ngô Quyền",
+        "address":  "910A Ngô Quyền, Sơn Trà, Đà Nẵng",
+        "city":  "Đà Nẵng",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Ngô Quyền, Đà Nẵng"
+    },
+    {
+        "name":  "Trạm sạc VinFast PVOIL Sân bay Đà Nẵng",
+        "address":  "Nguyễn Văn Linh, Hải Châu, Đà Nẵng",
+        "city":  "Đà Nẵng",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Sân bay Đà Nẵng"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Imperia Hải Phòng",
+        "address":  "KĐT Vinhomes Imperia, Hồng Bàng, Hải Phòng",
+        "city":  "Hải Phòng",
+        "type":  "super",
+        "power":  "Siêu nhanh 250kW",
+        "query":  "Trạm sạc VinFast Vinhomes Imperia Hải Phòng"
+    },
+    {
+        "name":  "Trạm sạc VinFast Nhà máy Cát Hải",
+        "address":  "Khu kinh tế Đình Vũ - Cát Hải, Hải Phòng",
+        "city":  "Hải Phòng",
+        "type":  "super",
+        "power":  "Siêu nhanh 250kW",
+        "query":  "Nhà máy VinFast Cát Hải, Hải Phòng"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Xuân Khánh",
+        "address":  "209 Đường 30/4, Ninh Kiều, Cần Thơ",
+        "city":  "Cần Thơ",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Xuân Khánh, Cần Thơ"
+    },
+    {
+        "name":  "Trạm sạc VinFast PVOIL Bến Ninh Kiều",
+        "address":  "Hai Bà Trưng, Tân An, Ninh Kiều, Cần Thơ",
+        "city":  "Cần Thơ",
+        "type":  "ac",
+        "power":  "Sạc thường 11kW",
+        "query":  "Trạm sạc VinFast Bến Ninh Kiều, Cần Thơ"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Hạ Long",
+        "address":  "Khu Cột Đồng Hồ, Bạch Đằng, Hạ Long, Quảng Ninh",
+        "city":  "Quảng Ninh",
+        "type":  "super",
+        "power":  "Siêu nhanh 250kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Hạ Long, Quảng Ninh"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Bắc Ninh",
+        "address":  "Ngã 6 Lý Thái Tổ, Suối Hoa, TP. Bắc Ninh",
+        "city":  "Bắc Ninh",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Bắc Ninh"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Thanh Hóa",
+        "address":  "27 Trần Phú, Điện Biên, TP. Thanh Hóa",
+        "city":  "Thanh Hóa",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Thanh Hóa"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Nghệ An",
+        "address":  "Quang Trung, TP. Vinh, Nghệ An",
+        "city":  "Nghệ An",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Vinh, Nghệ An"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Huế",
+        "address":  "50A Hùng Vương, Phú Nhuận, TP. Huế",
+        "city":  "Huế",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Huế"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Trần Phú Nha Trang",
+        "address":  "78-80 Trần Phú, Lộc Thọ, Nha Trang, Khánh Hòa",
+        "city":  "Khánh Hòa",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Trần Phú Nha Trang"
+    },
+    {
+        "name":  "Trạm sạc VinFast Quảng trường Lâm Viên Đà Lạt",
+        "address":  "Trần Quốc Toản, Phường 10, Đà Lạt, Lâm Đồng",
+        "city":  "Lâm Đồng",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Đà Lạt, Lâm Đồng"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Buôn Ma Thuột",
+        "address":  "78 Lý Thường Kiệt, Thắng Lợi, Buôn Ma Thuột, Đắk Lắk",
+        "city":  "Đắk Lắk",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Buôn Ma Thuột"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Dĩ An",
+        "address":  "ĐT743, Khu phố Thống Nhất, Dĩ An, Bình Dương",
+        "city":  "Bình Dương",
+        "type":  "super",
+        "power":  "Siêu nhanh 250kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Dĩ An, Bình Dương"
+    },
+    {
+        "name":  "Trạm sạc VinFast Vincom Plaza Biên Hòa",
+        "address":  "1096 Phạm Văn Thuận, Tân Mai, Biên Hòa, Đồng Nai",
+        "city":  "Đồng Nai",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Vincom Plaza Biên Hòa, Đồng Nai"
+    },
+    {
+        "name":  "Trạm sạc VinFast PVOIL Bãi Sau Vũng Tàu",
+        "address":  "Thùy Vân, Phường Thắng Tam, TP. Vũng Tàu",
+        "city":  "Bà Rịa - Vũng Tàu",
+        "type":  "fast",
+        "power":  "Sạc nhanh 60kW",
+        "query":  "Trạm sạc VinFast Vũng Tàu"
+    },
+    {
+        "name":  "Trạm sạc VinFast Grand World Phú Quốc",
+        "address":  "Gành Dầu, TP. Phú Quốc, Kiên Giang",
+        "city":  "Kiên Giang",
+        "type":  "super",
+        "power":  "Siêu nhanh 150kW",
+        "query":  "Trạm sạc VinFast Phú Quốc, Kiên Giang"
+    }
+]
