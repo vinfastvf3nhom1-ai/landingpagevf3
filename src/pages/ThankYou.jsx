@@ -1,4 +1,4 @@
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import "../styles/pages.css";
 
 function ThankYou() {
@@ -6,6 +6,10 @@ function ThankYou() {
   const queryType = new URLSearchParams(search).get("type");
   const formType = state?.formType ?? queryType;
   const submitted = formType === "consultation" || formType === "maintenance";
+  const mainSiteUrl = import.meta.env.VITE_MAIN_SITE_URL?.trim() || window.location.origin;
+  const mainSite = new URL(mainSiteUrl);
+  const homeUrl = new URL("/", mainSite).href;
+  const nextUrl = new URL(submitted ? "/uu-dai" : "/dang-ky-tu-van", mainSite).href;
 
   return (
     <div className="page-container">
@@ -20,12 +24,12 @@ function ThankYou() {
             : "Trang cảm ơn chỉ xác nhận sau khi biểu mẫu gửi dữ liệu thành công. Hãy gửi yêu cầu tư vấn nếu bạn cần được liên hệ."}
         </p>
         <div className="thankyou-actions">
-          <Link to="/" className="btn btn-primary">
+          <a href={homeUrl} className="btn btn-primary">
             Về trang chủ
-          </Link>
-          <Link to={submitted ? "/uu-dai" : "/dang-ky-tu-van"} className="btn btn-outline">
+          </a>
+          <a href={nextUrl} className="btn btn-outline">
             {submitted ? "Xem ưu đãi" : "Đăng ký tư vấn"}
-          </Link>
+          </a>
         </div>
       </div>
     </div>

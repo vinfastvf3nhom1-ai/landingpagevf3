@@ -65,7 +65,7 @@ flowchart TD
 
 1. Tạo hai Netlify site từ cùng repository: một site landing page và một site cảm ơn. Mỗi site có hostname mặc định riêng dạng `<site-name>.netlify.app`.
 2. `netlify.toml` đặt sẵn lệnh build, thư mục publish, thư mục Function và fallback cho URL của React Router.
-3. Đặt `VITE_THANK_YOU_URL=https://<site-cam-on>.netlify.app/` ở biến **Build** của cả hai site rồi deploy lại. Site cảm ơn nhận loại yêu cầu qua query string và hiện trang cảm ơn tại `/`.
+3. Đặt `VITE_THANK_YOU_URL=https://<site-cam-on>.netlify.app/` và `VITE_MAIN_SITE_URL=https://landingpagevf3.netlify.app/` trong biến **Build** của cả hai site rồi deploy lại. Site cảm ơn nhận loại yêu cầu qua query string, hiện riêng trang cảm ơn tại `/`, và các nút điều hướng quay về site chính.
 4. Ở site landing page, đặt `MAIL_HOST`, `MAIL_PORT`, `MAIL_USER`, `MAIL_PASS`, `MAIL_TO` và `MAIL_FROM_NAME` để Function gửi thư. Chỉ nhập các giá trị này trong phần môi trường phía server, không lưu trong repository.
 5. Netlify không tự đọc `.env` khi build trên cloud. Nhập `VITE_*` ở scope Build và `MAIL_*` ở scope Functions trong Dashboard.
 

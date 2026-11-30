@@ -125,11 +125,15 @@ function App() {
 
   return (
     <>
-      <Header />
+      {!isThankYouHost && <Header />}
 
       <main>
         <Routes>
-          <Route path="/" element={isThankYouHost ? <ThankYou /> : <Home />} />
+          {isThankYouHost ? (
+            <Route path="*" element={<ThankYou />} />
+          ) : (
+            <>
+          <Route path="/" element={<Home />} />
           <Route path="/vf3" element={<VF3 />} />
           <Route path="/tram-sac" element={<Charging />} />
           <Route path="/kinh-nghiem" element={<Experience />} />
@@ -139,10 +143,12 @@ function App() {
           <Route path="/bai-viet/:slug" element={<ArticleDetail />} />
           <Route path="/cam-on" element={<ThankYou />} />
           <Route path="*" element={<NotFound />} />
+            </>
+          )}
         </Routes>
       </main>
 
-      <Footer />
+      {!isThankYouHost && <Footer />}
     </>
   );
 }
